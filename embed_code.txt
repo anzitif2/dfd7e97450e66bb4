@@ -1,0 +1,9 @@
+Video URL:
+https://anzitif2.github.io/player/?list=https://raw.githubusercontent.com/anzitif2/dfd7e97450e66bb4/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://anzitif2.github.io/player/?list=https://raw.githubusercontent.com/anzitif2/dfd7e97450e66bb4/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/7df04ac32d9452fa3a62a25be153ce98.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/5e2ef40962905354d382903ee6f8e958.ass
